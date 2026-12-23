@@ -1,0 +1,58 @@
+﻿{
+    "variants":  {
+                     "lit=0":  {
+                                   "model":  "infinity_nexus_miner:block/miner"
+                               },
+                     "lit=1":  {
+                                   "model":  "infinity_nexus_miner:block/miner_1"
+                               },
+                     "lit=2":  {
+                                   "model":  "infinity_nexus_miner:block/miner_2"
+                               },
+                     "lit=3":  {
+                                   "model":  "infinity_nexus_miner:block/miner_3"
+                               },
+                     "lit=4":  {
+                                   "model":  "infinity_nexus_miner:block/miner_4"
+                               },
+                     "lit=5":  {
+                                   "model":  "infinity_nexus_miner:block/miner_5"
+                               },
+                     "lit=6":  {
+                                   "model":  "infinity_nexus_miner:block/miner_6"
+                               },
+                     "lit=7":  {
+                                   "model":  "infinity_nexus_miner:block/miner_7"
+                               },
+                     "lit=8":  {
+                                   "model":  "infinity_nexus_miner:block/miner_8"
+                               },
+                     "lit=9":  {
+                                   "model":  "infinity_nexus_miner:block/miner_on"
+                               },
+                     "lit=10":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_1"
+                                },
+                     "lit=11":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_2"
+                                },
+                     "lit=12":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_3"
+                                },
+                     "lit=13":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_4"
+                                },
+                     "lit=14":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_5"
+                                },
+                     "lit=15":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_6"
+                                },
+                     "lit=16":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_7"
+                                },
+                     "lit=17":  {
+                                    "model":  "infinity_nexus_miner:block/miner_on_8"
+                                }
+                 }
+}

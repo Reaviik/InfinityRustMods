@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:nether_star",
+    "B": "minecraft:netherite_pickaxe",
+    "C": "minecraft:barrel",
+    "D": "infinity_nexus_miner:obsidian_structure",
+    "E": "infinity_nexus_miner:ancient_crystal_block"
+  },
+  "pattern": [
+    "ABA",
+    "CDC",
+    "EEE"
+  ],
+  "result": {
+    "id": "infinity_nexus_miner:compact_miner"
+  },
+  "show_notification": true
+}

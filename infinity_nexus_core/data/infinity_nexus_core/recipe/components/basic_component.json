@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:iron_ingot",
+    "B": "minecraft:copper_ingot",
+    "C": "infinity_nexus_core:redstone_component"
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "result": {
+    "id": "infinity_nexus_core:basic_component"
+  },
+  "show_notification": true
+}

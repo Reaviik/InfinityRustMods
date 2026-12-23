@@ -1,0 +1,20 @@
+[package]
+name = "mod-infinity_nexus_miner"
+version = "1.0.0"
+edition = "2024"
+
+[dependencies]
+# The pinned SDK's API crate. This addon uses the SDK copy of the sibling `infinity_nexus_core`
+# (same build): the wasm group build stages both mods into one Cargo workspace, and two separate
+# SDK copies would put two `horizon-core` packages (same name/version, different paths) in one
+# lockfile, which Cargo refuses. Any other registry dependency must be pinned with
+# `horizon-launcher native-lock .` before building.
+horizon-mod-api = { path = "../infinity_nexus_core/.horizon/sdk/api/crates/horizon-mod-api" }
+# Mod biblioteca do Infinity Nexus Core (projeto irmao). O alias e o id do mod, nao o nome do
+# pacote; o `cargo horizon-mod build --wasm` junta os dois no grupo wasm e grava o hash em
+# `[wasm.linked]`.
+infinity_nexus_core = { package = "mod-infinity_nexus_core", path = "../infinity_nexus_core" }
+
+# The SDK build this mod is made for: `cargo horizon-mod update` moves it.
+[package.metadata.horizon]
+sdk = "c666da0ce8ba97d5542e9d321d40f9df10455e29"

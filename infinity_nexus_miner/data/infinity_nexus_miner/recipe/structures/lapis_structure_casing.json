@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:copper_ingot",
+    "B": "infinity_nexus_miner:stone_structure",
+    "C": "infinity_nexus_miner:marine_crystal"
+  },
+  "pattern": [
+    " A ",
+    "ACA",
+    " B "
+  ],
+  "result": {
+    "id": "infinity_nexus_miner:lapis_structure",
+    "count": 1
+  },
+  "show_notification": true
+}

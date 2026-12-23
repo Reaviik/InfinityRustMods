@@ -1,0 +1,31 @@
+# ID do mod: so letras minusculas (a-z), digitos e "_", de 1 a 64 caracteres.
+# Nao pode ser nome reservado do Windows (con, prn, aux, nul, com1..9, lpt1..9).
+# O id aparece no nome do arquivo (target/horizon-mod/<id>.hmod), no horizon-mods.txt
+# (mod.<id>:true) e no namespace dos seus blocos/itens (<id>:caminho).
+id = "infinity_nexus_miner"
+name = "Infinity Nexus Miner"
+version = "1.0.0"
+description = "Infinity Nexus Miner: addon do ecossistema Infinity Nexus construido sobre o Infinity Nexus Core."
+authors = ["Reavik"]
+license = "MIT"
+
+# A wasm mod: Rust em src/, compilado para mod.wasm por `cargo horizon-mod build --wasm`
+# contra o SDK que o Cargo.toml fixa, junto com data/ e assets/.
+api = "0.2"
+# "both" = roda no cliente e no servidor; "server" = so servidor; "client" = so cliente.
+side = "both"
+# capabilities = o que o mod pode registrar; "registries" permite blocos, itens, mobs, etc.
+# (a lista de valores aceitos esta em docs/modding/src/reference/manifest.md do repo).
+capabilities = ["registries"]
+
+# Dependencia do mod biblioteca (requisito de load + link do mod.wasm no grupo wasm).
+[dependencies]
+infinity_nexus_core = "^1"
+
+[wasm]
+sha512 = "ac1967ba05ed8d0e4bfa418d25e7512be2b0039a07c5f5ef28b364ea6c126d344e8040214c4fd844fb3e8cd71f13b09b0a99bece06b34c7b9657bf185ac6e02b"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+linked = { infinity_nexus_core = "e3eb6693d6e104843b0c869bb4d435b703dd7a3b41bffc21018c601953f6de7879b6d09999a3cb0f3fdbe91ed46f827256b6a3af9cca158b72e9758acbff303b" }
+
+# A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro
+# `cargo horizon-mod build --wasm`. Nao edite a mao.

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:grass_block"
+  ],
+  "result": {
+    "count": 1,
+    "id": "infinity_nexus_core:fake_grass_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:redstone",
+    "B": "minecraft:book",
+    "C": "minecraft:feather"
+  },
+  "pattern": [
+    "BA",
+    "C "
+  ],
+  "result": {
+    "id": "infinity_nexus_core:guide"
+  },
+  "show_notification": true
+}

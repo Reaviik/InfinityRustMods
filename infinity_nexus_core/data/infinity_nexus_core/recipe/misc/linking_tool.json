@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:chest",
+    "B": "minecraft:copper_ingot",
+    "C": "minecraft:ender_pearl",
+    "D": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    "  A",
+    "BC ",
+    "D  "
+  ],
+  "result": {
+    "id": "infinity_nexus_core:linking_tool"
+  },
+  "show_notification": true
+}
