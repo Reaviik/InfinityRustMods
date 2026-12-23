@@ -1,0 +1,27 @@
+# Build outputs and generated files
+**/target/
+**/.horizon/
+**/mod.wasm
+**/*.hmod
+release/
+
+# Secrets and local signing material
+*.key
+**/*.key
+.env
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal notes and non-published development material
+AGENTS.md
+Knologe.md
+CHECKLIST_PARIDADE.md
+_template/
+greeter/
+
+# Work in progress, not part of the published mods yet
+infinity_nexus_cables/
