@@ -92,12 +92,12 @@ version = "1.0.0"
 published = "2026-12-23"
 game = "26.3"
 file = "infinity_nexus_core.hmod"
-sha256 = "8f991868f3b06e94587c223f96ab02d72537e99d6a746e0e7e46f4727751ee09"
+sha256 = "92c8dca53671b01efe1323aea7f08456efbec05ae2e83d325b6c6e77fe36f2d7"
 signature = """
 untrusted comment: signature from minisign secret key
-RUQRyqcorcKuC5NT72cKkd7Bciql0LdmGnXGSjhTXDn0ZLk4pD4khkPK/Ifv2lnH5LF+X//TKQCOI/q7kBpu9S4AT+xo5ZHJrQ4=
-trusted comment: timestamp:1798045846\tfile:infinity_nexus_core.hmod\thashed
-d/GCBhicigKkCy1XmDcCaHFxte1GLTcwAnoUgSxw/8TISeovPrR9t6PETFKqLFCaB52xtaQAaFhJ10u35rBGAQ==
+RUQRyqcorcKuCyzVNFQUdAUTHDG6GQfyOUMAdPBq4VU1ZTbEeHE8vNxsLf/9zyIm87CoWABmZ9/mA7RfAQsp7JJBfjgWUCbjUAI=
+trusted comment: timestamp:1798048945\tfile:infinity_nexus_core.hmod\thashed
+pKaN9FA0NDW5m4E5WfB/t2c2ezIaxWe3z1RaHGV/KvSm6Vv7Dz3WpKN0/UI95OygOk/dLPc/IOGsHbcH4hyiAg==
 """
 changelog = "First release: initial Infinity Nexus Core library."
 ```
@@ -134,12 +134,12 @@ version = "1.0.0"
 published = "2026-12-23"
 game = "26.3"
 file = "infinity_nexus_miner.hmod"
-sha256 = "9f48d0fc2246361fdb063ea669c87825100510092a8eab602962896cbb37f5f2"
+sha256 = "b4d2533b296b06ef6ce0234d4558ea2897d9fdb50bc397cb15b0cc7aba259147"
 signature = """
 untrusted comment: signature from minisign secret key
-RUQRyqcorcKuC0fFpvmzAYHhVEtxZFDb9BKAShVKp+ilN5cqJzXu8HSNOhBwsPqGFoI5kbsVQfNRwu1CjrGl9vytwrUjRZpMcgI=
-trusted comment: timestamp:1798046115\tfile:infinity_nexus_miner.hmod\thashed
-6FwEuJq5NspnoUPYBRD9VEQJNW8Wx+yDXZioPM/qSGx6m1Wrwd36JYTHbP7GgBKuVrnmnk201qCWOBI9rpc9AQ==
+RUQRyqcorcKuC7y1UBbpbLc/+B+h74gsWvXdhqolRzRrIyhiaYKrBKYaqnj+Gkn3UA/AKj0q+mj/V1qY/0wKtWNcYobrNCTgYg4=
+trusted comment: timestamp:1798048945\tfile:infinity_nexus_miner.hmod\thashed
+DriHLg3OZlOmCSEale6A7nkFSzygSc4clAT+n426KLcZZea8zxyZzCOhUIE4FS6jlK+z+9wEs5LEqNPjq3nsCA==
 """
 changelog = "First release: miner and compact miner blocks, Data Core, recipes, upgrades, block entity renderer and portal particles."
 ```

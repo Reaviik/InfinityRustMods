@@ -2,9 +2,9 @@
 	"credit": "Made with Blockbench",
 	"render_type": "translucent",
 	"textures": {
-		"0": "infinity_nexus_miner:block/iron_structure_base",
+		"0": "minecraft:block/iron_block",
 		"1": "infinity_nexus_miner:block/machine_casing",
-		"particle": "infinity_nexus_miner:block/iron_structure_base"
+		"particle": "minecraft:block/iron_block"
 	},
 	"elements": [
 		{
