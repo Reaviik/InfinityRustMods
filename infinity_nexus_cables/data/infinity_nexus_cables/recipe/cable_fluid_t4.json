@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "infinity_nexus_cables:cable_fluid_t3",
+    "infinity_nexus_cables:cable_fluid_t3",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "infinity_nexus_cables:cable_fluid_t4",
+    "count": 1
+  }
+}

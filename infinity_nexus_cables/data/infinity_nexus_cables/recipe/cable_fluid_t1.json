@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RSR",
+    "IRI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "R": "#c:dusts/redstone",
+    "S": "minecraft:bucket"
+  },
+  "result": {
+    "id": "infinity_nexus_cables:cable_fluid_t1",
+    "count": 8
+  }
+}

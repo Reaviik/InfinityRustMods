@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "infinity_nexus_cables:cable_item_t1",
+    "infinity_nexus_cables:cable_fluid_t1",
+    "infinity_nexus_cables:cable_energy_t1",
+    "infinity_nexus_cables:cable_redstone_t1",
+    "infinity_nexus_cables:cable_entity_t1",
+    "minecraft:slime_ball"
+  ],
+  "result": {
+    "id": "infinity_nexus_cables:cable_universal_t1",
+    "count": 1
+  }
+}

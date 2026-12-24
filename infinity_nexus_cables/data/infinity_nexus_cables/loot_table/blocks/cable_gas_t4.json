@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "infinity_nexus_cables:cable_gas_t4"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "infinity_nexus_cables:blocks/cable_gas_t4"
+}

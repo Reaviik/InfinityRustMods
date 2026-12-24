@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "RPR",
+    "IRI"
+  ],
+  "key": {
+    "I": "#c:ingots/iron",
+    "R": "#c:dusts/redstone",
+    "P": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "infinity_nexus_cables:cable_entity_t1",
+    "count": 8
+  }
+}

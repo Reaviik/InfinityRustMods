@@ -1,0 +1,27 @@
+id = "infinity_nexus_cables"
+name = "Infinity Nexus Cables"
+version = "1.0.0"
+description = "Infinity Nexus Cables: addon do ecossistema Infinity Nexus construido sobre o Infinity Nexus Core."
+authors = ["Reavik"]
+license = "MIT"
+
+# A wasm mod: Rust em src/, compilado para mod.wasm por `cargo horizon-mod build --wasm`
+# contra o SDK que o Cargo.toml fixa, junto com data/ e assets/.
+api = "0.2"
+# "both" = roda no cliente e no servidor; "server" = so servidor; "client" = so cliente.
+side = "both"
+# capabilities = o que o mod pode registrar; "registries" permite blocos, itens, mobs, etc.
+# (a lista de valores aceitos esta em docs/modding/src/reference/manifest.md do repo).
+capabilities = ["registries"]
+
+# Dependencia do mod biblioteca (requisito de load + link do mod.wasm no grupo wasm).
+[dependencies]
+infinity_nexus_core = "^1"
+
+[wasm]
+sha512 = "b954a29ee262c934f3c792a4615b90c04641194a56023cc66f2e17034d9ac780cd8b6197022fc2b0fde4b2e2fde693f35892995bb1238134c6a978316d6bd585"
+toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
+linked = { infinity_nexus_core = "2ebc36918fa9d91f4bab6cca292b6c8ca34d29a4c7e4698fada4e81248e2f1258c31fe57cac7697c3017a9f747b81646c8a4d8f804793a83f0e33cacc2e09fc6" }
+
+# A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro
+# `cargo horizon-mod build --wasm`. Nao edite a mao.
