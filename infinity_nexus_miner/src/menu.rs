@@ -3,7 +3,7 @@
 
 use mod_api::{
     ClientHost, DrawContext, Host, Identifier, ItemKey, ItemStack, MenuContainer, MenuPart,
-    MenuSlotRulesEvent, RuntimeSprite, ScreenSlot, TextureAtlas,
+    MenuSlotRulesEvent, RuntimeSprite, TextureAtlas,
 };
 
 use infinity_nexus_core::menu::{
@@ -177,7 +177,7 @@ impl MenuPart for MinerMenuPart {
 }
 
 /// Layout da tela: slots do container na ordem do container (ver `ContainerMiner`/`ContainerCompactMiner`).
-pub fn screen_slots(compact: bool) -> Vec<Option<ScreenSlot>> {
+pub fn screen_slots(compact: bool) -> Vec<Option<[f32; 2]>> {
     let mut slots = vec![None; slot_count(compact)];
     for index in 0..9 {
         let col = (index % 3) as f32;

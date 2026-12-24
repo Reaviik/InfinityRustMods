@@ -5,7 +5,7 @@
     "A": "minecraft:nether_star",
     "B": "minecraft:netherite_pickaxe",
     "C": "minecraft:barrel",
-    "D": "infinity_nexus_miner:obsidian_structure",
+    "D": "infinity_nexus_miner:netherite_structure",
     "E": "infinity_nexus_miner:ancient_crystal_block"
   },
   "pattern": [

@@ -39,13 +39,13 @@
 
   "block.infinity_nexus_miner.wood_structure": "木质结构",
   "block.infinity_nexus_miner.stone_structure": "石质结构",
-  "block.infinity_nexus_miner.lapis_structure": "青金石结构",
+  "block.infinity_nexus_miner.copper_structure": "青金石结构",
   "block.infinity_nexus_miner.iron_structure": "铁质结构",
   "block.infinity_nexus_miner.gold_structure": "金质结构",
   "block.infinity_nexus_miner.quartz_structure": "石英结构",
   "block.infinity_nexus_miner.diamond_structure": "钻石结构",
   "block.infinity_nexus_miner.emerald_structure": "绿宝石结构",
-  "block.infinity_nexus_miner.obsidian_structure": "黑曜石结构",
+  "block.infinity_nexus_miner.netherite_structure": "黑曜石结构",
 
   "tooltip.infinity_nexus_miner.structure_slot_tooltip": "结构槽位",
   "tooltip.infinity_nexus_miner.output_slot_tooltip": "输出槽位",

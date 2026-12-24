@@ -2,12 +2,12 @@
   "values": [
     "infinity_nexus_miner:miner",
     "infinity_nexus_miner:stone_structure",
-    "infinity_nexus_miner:lapis_structure",
+    "infinity_nexus_miner:copper_structure",
     "infinity_nexus_miner:iron_structure",
     "infinity_nexus_miner:gold_structure",
     "infinity_nexus_miner:quartz_structure",
     "infinity_nexus_miner:diamond_structure",
     "infinity_nexus_miner:emerald_structure",
-    "infinity_nexus_miner:obsidian_structure"
+    "infinity_nexus_miner:netherite_structure"
   ]
 }

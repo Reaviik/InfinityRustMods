@@ -1,7 +1,7 @@
 # Infinity Nexus Core - biblioteca base para os mods Infinity Nexus no Horizon.
 id = "infinity_nexus_core"
 name = "Infinity Nexus Core"
-version = "1.0.0"
+version = "1.0.1"
 description = "Core library mod for the Infinity Nexus mods: components, upgrades, linking tool, fake blocks, energy/fluid/item utilities and menu slots."
 authors = ["Reavik"]
 license = "MIT"
@@ -13,7 +13,7 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "e3eb6693d6e104843b0c869bb4d435b703dd7a3b41bffc21018c601953f6de7879b6d09999a3cb0f3fdbe91ed46f827256b6a3af9cca158b72e9758acbff303b"
+sha512 = "2ebc36918fa9d91f4bab6cca292b6c8ca34d29a4c7e4698fada4e81248e2f1258c31fe57cac7697c3017a9f747b81646c8a4d8f804793a83f0e33cacc2e09fc6"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
 
 # A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro

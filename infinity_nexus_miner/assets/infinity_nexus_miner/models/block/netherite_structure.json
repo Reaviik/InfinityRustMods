@@ -2,9 +2,9 @@
 	"credit": "Made with Blockbench",
 	"render_type": "translucent",
 	"textures": {
-		"0": "infinity_nexus_miner:block/obsidian_structure_base",
+		"0": "infinity_nexus_miner:block/netherite_structure_base",
 		"1": "infinity_nexus_miner:block/machine_casing",
-		"particle": "infinity_nexus_miner:block/obsidian_structure_base"
+		"particle": "infinity_nexus_miner:block/netherite_structure_base"
 	},
 	"elements": [
 		{

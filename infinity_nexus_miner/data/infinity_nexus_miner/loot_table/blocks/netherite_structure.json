@@ -11,11 +11,11 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "infinity_nexus_miner:lapis_structure"
+          "name": "infinity_nexus_miner:netherite_structure"
         }
       ],
       "rolls": 1.0
     }
   ],
-  "random_sequence": "infinity_nexus_miner:blocks/lapis_structure"
+  "random_sequence": "infinity_nexus_miner:blocks/netherite_structure"
 }

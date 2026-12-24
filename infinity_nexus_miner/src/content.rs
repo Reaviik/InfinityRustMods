@@ -78,13 +78,13 @@ struct StructureDef {
 const STRUCTURES: [StructureDef; 9] = [
     StructureDef { name: "wood", explosion_resistance: 1.0, sounds: SOUND_WOOD, map_color: MAP_WOOD },
     StructureDef { name: "stone", explosion_resistance: 3.0, sounds: SOUND_COPPER, map_color: MAP_ORANGE },
-    StructureDef { name: "lapis", explosion_resistance: 6.0, sounds: SOUND_METAL, map_color: MAP_GOLD },
+    StructureDef { name: "copper", explosion_resistance: 6.0, sounds: SOUND_METAL, map_color: MAP_GOLD },
     StructureDef { name: "iron", explosion_resistance: 4.0, sounds: SOUND_COPPER, map_color: MAP_TERRACOTTA_WHITE },
     StructureDef { name: "gold", explosion_resistance: 4.0, sounds: SOUND_COPPER, map_color: MAP_TERRACOTTA_WHITE },
     StructureDef { name: "quartz", explosion_resistance: 4.0, sounds: SOUND_COPPER, map_color: MAP_BLACK },
     StructureDef { name: "diamond", explosion_resistance: 5.0, sounds: SOUND_METAL, map_color: MAP_BLACK },
     StructureDef { name: "emerald", explosion_resistance: 5.0, sounds: SOUND_METAL, map_color: MAP_YELLOW },
-    StructureDef { name: "obsidian", explosion_resistance: 5.0, sounds: SOUND_METAL, map_color: MAP_BLACK },
+    StructureDef { name: "netherite", explosion_resistance: 5.0, sounds: SOUND_METAL, map_color: MAP_BLACK },
 ];
 
 /// Os 8 cristais (`Crystals`): nome, raridade e `tier` (1..=8).
@@ -114,7 +114,7 @@ pub fn structure_id(name: &str) -> String {
 /// Nomes dos 9 blocos de estrutura, na ordem dos tiers 1..=9
 /// (`MinerTierStructure.getStructureBlock`).
 pub const STRUCTURE_NAMES: [&str; 9] = [
-    "wood", "stone", "lapis", "iron", "gold", "quartz", "diamond", "emerald", "obsidian",
+    "wood", "stone", "copper", "iron", "gold", "quartz", "diamond", "emerald", "netherite",
 ];
 
 /// Id do bloco de estrutura exigido pelo nivel `tier` (1..=9); `None` fora do intervalo.

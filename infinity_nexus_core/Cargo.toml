@@ -1,6 +1,6 @@
 [package]
 name = "mod-infinity_nexus_core"
-version = "1.0.0"
+version = "1.0.1"
 edition = "2024"
 
 [dependencies]
@@ -11,4 +11,4 @@ horizon-mod-api = { path = ".horizon/sdk/api/crates/horizon-mod-api" }
 
 # The SDK build this mod is made for: `cargo horizon-mod update` moves it.
 [package.metadata.horizon]
-sdk = "c666da0ce8ba97d5542e9d321d40f9df10455e29"
+sdk = "fe2aeab55844548807f4d4569ef6d4eae54906b1"

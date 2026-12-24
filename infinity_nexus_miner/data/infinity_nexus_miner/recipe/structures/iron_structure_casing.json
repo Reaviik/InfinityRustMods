@@ -3,7 +3,7 @@
   "category": "misc",
   "key": {
     "A": "minecraft:iron_ingot",
-    "B": "infinity_nexus_miner:lapis_structure",
+    "B": "infinity_nexus_miner:copper_structure",
     "C": "infinity_nexus_miner:citrium_crystal"
   },
   "pattern": [

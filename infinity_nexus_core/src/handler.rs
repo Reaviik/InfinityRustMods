@@ -365,7 +365,6 @@ impl RestrictedItemStackHandler {
             inputs,
             outputs,
             menu: None,
-            facing: None,
             ..Default::default()
         }
     }

@@ -31,7 +31,7 @@ pub use fluid_type::{BaseFluidType, DEFAULT_FOG_END, DEFAULT_FOG_START};
 pub use handler::{release_handler, RestrictedItemStackHandler};
 pub use menu::{
     machine_screen, machine_screen_at, player_hotbar_position, player_inventory_position,
-    screen_slot, screen_slot_with_icon, MachineMenuPart, HOTBAR_OFFSET_Y, HOTBAR_SLOT_COUNT,
+    screen_slot, MachineMenuPart, HOTBAR_OFFSET_Y, HOTBAR_SLOT_COUNT,
     HOTBAR_Y, PLAYER_INVENTORY_COLUMN_COUNT, PLAYER_INVENTORY_ROW_COUNT,
     PLAYER_INVENTORY_SLOT_COUNT, PLAYER_INVENTORY_X, PLAYER_INVENTORY_Y, SLOT_SIZE,
     VANILLA_SCREEN_HEIGHT, VANILLA_SCREEN_WIDTH, VANILLA_SLOT_COUNT,

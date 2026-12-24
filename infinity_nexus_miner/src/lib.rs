@@ -36,7 +36,7 @@ fn register_machine(r: &mut dyn Registrar, block_id: &str, compact: bool) {
         inputs: (menu::UPGRADE_SLOTS[0]..slots).collect(),
         outputs: menu::OUTPUT_SLOTS.to_vec(),
         menu: Some(menu_id(compact)),
-        facing: None,
+        ..Default::default()
     };
     r.block_container(&block, container);
     let energy = ModEnergyBuffer {
@@ -45,7 +45,7 @@ fn register_machine(r: &mut dyn Registrar, block_id: &str, compact: bool) {
         max_extract: miner::ENERGY_TRANSFER,
         insert_faces: [true; 6],
         extract_faces: [true; 6],
-        facing: None,
+        ..Default::default()
     };
     r.block_energy(&block, energy);
     r.menu_part(&menu_id(compact), menu::MinerMenuPart::new(compact));

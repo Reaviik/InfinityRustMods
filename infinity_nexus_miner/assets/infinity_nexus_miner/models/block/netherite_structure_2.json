@@ -1,8 +1,8 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "infinity_nexus_miner:block/miner/miner_2",
-		"particle": "infinity_nexus_miner:block/lapis_structure_base"
+		"0": "infinity_nexus_miner:block/miner/miner_8",
+		"particle": "infinity_nexus_miner:block/netherite_structure_base"
 	},
 	"elements": [
 		{

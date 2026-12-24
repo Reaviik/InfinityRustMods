@@ -37,7 +37,7 @@
 
 use mod_api::{
     Host, LoopContext, MenuContainer, MenuPart, MenuSlotPickupEvent, MenuSlotRulesEvent,
-    MenuStillValidEvent, Screen, ScreenSlot,
+    MenuStillValidEvent, Screen,
 };
 
 use crate::handler::RestrictedItemStackHandler;
@@ -87,28 +87,17 @@ pub fn player_hotbar_position(column: usize) -> [f32; 2] {
     ]
 }
 
-/// `ScreenSlot` na posicao `(x, y)` sem icone de slot vazio (`Slot.getNoItemIcon`).
-pub fn screen_slot(x: f32, y: f32) -> ScreenSlot {
-    ScreenSlot {
-        position: [x, y],
-        ..ScreenSlot::default()
-    }
-}
-
-/// `ScreenSlot` na posicao `(x, y)` com o sprite de GUI `icon` desenhado 16x16
-/// quando o slot esta vazio (por exemplo `mymod:container/slot/upgrade`).
-pub fn screen_slot_with_icon(x: f32, y: f32, icon: impl Into<String>) -> ScreenSlot {
-    ScreenSlot {
-        position: [x, y],
-        no_item_icon: Some(icon.into()),
-        ..ScreenSlot::default()
-    }
+/// Posicao `(x, y)` de um slot do container em `Screen.slots`.
+/// Icones de slot vazio e slots de equipamento declaram-se com
+/// `Registrar::menu_screen_extras` e `ScreenExtras` (SDK 26.4.1).
+pub fn screen_slot(x: f32, y: f32) -> [f32; 2] {
+    [x, y]
 }
 
 /// `Screen` de uma maquina: tamanho do painel, os slots do container (na ordem
 /// do container; `None` esconde o slot) e o inventario do jogador na posicao
 /// vanilla (`inventory_x = 8`, `inventory_y = 84`, hotbar 58 abaixo).
-pub fn machine_screen(width: f32, height: f32, slots: Vec<Option<ScreenSlot>>) -> Screen {
+pub fn machine_screen(width: f32, height: f32, slots: Vec<Option<[f32; 2]>>) -> Screen {
     machine_screen_at(width, height, slots, PLAYER_INVENTORY_X, PLAYER_INVENTORY_Y)
 }
 
@@ -117,7 +106,7 @@ pub fn machine_screen(width: f32, height: f32, slots: Vec<Option<ScreenSlot>>) -
 pub fn machine_screen_at(
     width: f32,
     height: f32,
-    slots: Vec<Option<ScreenSlot>>,
+    slots: Vec<Option<[f32; 2]>>,
     inventory_x: f32,
     inventory_y: f32,
 ) -> Screen {

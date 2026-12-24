@@ -50,13 +50,13 @@
 
   "block.infinity_nexus_miner.wood_structure": "Estrutura de Madeira",
   "block.infinity_nexus_miner.stone_structure": "Estrutura de Pedra",
-  "block.infinity_nexus_miner.lapis_structure": "Estrutura de Lápis-Lazúli",
+  "block.infinity_nexus_miner.copper_structure": "Estrutura de Lápis-Lazúli",
   "block.infinity_nexus_miner.iron_structure": "Estrutura de Ferro",
   "block.infinity_nexus_miner.gold_structure": "Estrutura de Ouro",
   "block.infinity_nexus_miner.quartz_structure": "Estrutura de Quartzo",
   "block.infinity_nexus_miner.diamond_structure": "Estrutura de Diamante",
   "block.infinity_nexus_miner.emerald_structure": "Estrutura de Esmeralda",
-  "block.infinity_nexus_miner.obsidian_structure": "Estrutura de Obsidiana",
+  "block.infinity_nexus_miner.netherite_structure": "Estrutura de Netherita",
   "block.infinity_nexus_miner.structural_block": "Bloco de Estrutura",
 
   "tooltip.infinity_nexus_miner.structure_slot_tooltip": "Slot de Estrutura",

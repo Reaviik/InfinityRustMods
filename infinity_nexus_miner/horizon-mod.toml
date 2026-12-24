@@ -4,7 +4,7 @@
 # (mod.<id>:true) e no namespace dos seus blocos/itens (<id>:caminho).
 id = "infinity_nexus_miner"
 name = "Infinity Nexus Miner"
-version = "1.0.0"
+version = "1.0.1"
 description = "Infinity Nexus Miner: addon do ecossistema Infinity Nexus construido sobre o Infinity Nexus Core."
 authors = ["Reavik"]
 license = "MIT"
@@ -23,9 +23,9 @@ capabilities = ["registries"]
 infinity_nexus_core = "^1"
 
 [wasm]
-sha512 = "ac1967ba05ed8d0e4bfa418d25e7512be2b0039a07c5f5ef28b364ea6c126d344e8040214c4fd844fb3e8cd71f13b09b0a99bece06b34c7b9657bf185ac6e02b"
+sha512 = "50264d0b3f2f54ece88733efd347ebadcf2b251c1a5cff7e62d861de39122a57c386fb76de3aba22ef375536a12802e73d3566917f698461087916e36153e558"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
-linked = { infinity_nexus_core = "e3eb6693d6e104843b0c869bb4d435b703dd7a3b41bffc21018c601953f6de7879b6d09999a3cb0f3fdbe91ed46f827256b6a3af9cca158b72e9758acbff303b" }
+linked = { infinity_nexus_core = "2ebc36918fa9d91f4bab6cca292b6c8ca34d29a4c7e4698fada4e81248e2f1258c31fe57cac7697c3017a9f747b81646c8a4d8f804793a83f0e33cacc2e09fc6" }
 
 # A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro
 # `cargo horizon-mod build --wasm`. Nao edite a mao.

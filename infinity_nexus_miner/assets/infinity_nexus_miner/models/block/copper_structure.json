@@ -1,9 +1,9 @@
 {
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "infinity_nexus_miner:block/lapis_structure_base",
+		"0": "infinity_nexus_miner:block/copper_structure_base",
 		"1": "infinity_nexus_miner:block/machine_casing",
-		"particle": "infinity_nexus_miner:block/lapis_structure_base"
+		"particle": "infinity_nexus_miner:block/copper_structure_base"
 	},
 	"elements": [
 		{
