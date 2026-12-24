@@ -1,7 +1,7 @@
 {
   "credit": "Made with Blockbench",
   "textures": {
-    "4": "infinity_nexus_miner:block/quartz_structure_base",
+    "4": "minecraft:block/quartz_block_side",
     "9": "infinity_nexus_miner:block/miner/miner_5",
     "particle": "infinity_nexus_miner:block/miner/miner_5"
   },

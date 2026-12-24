@@ -8,6 +8,18 @@
   "infinity_nexus_mod.jei_information": "§9此机器需要组件才能运作。",
   "item.infinity_nexus_miner.crystal_description": "§9此物品可从矿机对应层级获得",
 
+  "jei_horizon.info.infinity_nexus_miner.miner": "多方块结构矿机。\n需要无限枢纽核心的组件、\n燃料和有效的结构（按 A 组装）。\n它会开采有采矿配方的方块，\n应用时运并随机产出额外晶体。",
+  "jei_horizon.info.infinity_nexus_miner.compact_miner": "单方块紧凑型采矿机。\n数据核心槽需放入含完整矿石\n（256/256）的数据核心；\n每次操作按机器等级开采随机\n完整矿石，4-9 级还有额外产出。",
+  "jei_horizon.info.infinity_nexus_miner.data_core": "为紧凑型采矿机存储最多 16 种矿石。\n右键点击矿石进行注册；携带数据核心\n破坏矿石可累计至 256/256。\n只有完整的矿石才会被开采。",
+  "jei_horizon.info.infinity_nexus_miner.amber_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 1）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.marine_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 2）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.citrium_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 3）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.rubium_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 4）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.demetrium_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 5）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.agate_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 6）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.darium_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 7）。更高的组件等级每次操作\n可产出更多晶体和更高等级，\n最高为 8 级的特穆里姆晶体。",
+  "jei_horizon.info.infinity_nexus_miner.termurium_crystal": "矿机与紧凑型采矿机的额外产出晶体\n（等级 8），最高等级的晶体。",
+
   "item.infinity_nexus_miner.amber_crystal": "琥珀晶体",
   "item.infinity_nexus_miner.marine_crystal": "海蓝晶体",
   "item.infinity_nexus_miner.citrium_crystal": "黄水晶晶体",

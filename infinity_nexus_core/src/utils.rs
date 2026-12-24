@@ -417,7 +417,19 @@ impl ModUtils {
             let max_damage = effective_max_damage(&*host, stack);
             let infinity = resolve_item_key(&*host, content::INFINITY_COMPONENT)
                 .is_some_and(|key| key == stack.item());
-            if stack.damage() >= max_damage && !infinity {
+            if infinity {
+                // Componente de durabilidade infinita, sem `minecraft:max_damage`
+                // (maximo efetivo 0). No Horizon `minecraft:damage` acima do maximo
+                // e recusado no writeback do block entity (`InvalidStack`), revertendo
+                // o tick inteiro (progresso/saida/energia); nao ha desgaste a gravar.
+                if let Some(stack) = component.as_mut() {
+                    if stack.damage() != 0 {
+                        stack.set_damage(0);
+                    }
+                }
+                return;
+            }
+            if stack.damage() >= max_damage {
                 *component = component.take().and_then(|stack| stack.shrink(1));
                 SoundUtils::play_sound(
                     host,

@@ -9,6 +9,18 @@
   "infinity_nexus_mod.jei_information": "§9This machine needs a component to function.",
   "item.infinity_nexus_miner.crystal_description": "§9This item can be obtained from the Miner tier",
 
+  "jei_horizon.info.infinity_nexus_miner.miner": "Multiblock ore miner. Needs an Infinity Nexus Core component, fuel and a valid structure (press A to build it). Mines blocks that have mining recipes with Fortune applied and rolls bonus crystals.",
+  "jei_horizon.info.infinity_nexus_miner.compact_miner": "Single-block ore miner. Put a Data Core with complete ores (256/256) in its Data Core slot; each operation mines a random complete ore at the machine tier, with extra drops at tiers 4-9.",
+  "jei_horizon.info.infinity_nexus_miner.data_core": "Stores up to 16 ores for the Compact Miner. Right-click an ore to register it; breaking ores while carrying the Data Core counts up to 256/256 per ore. Only complete ores are mined.",
+  "jei_horizon.info.infinity_nexus_miner.amber_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 1). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.marine_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 2). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.citrium_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 3). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.rubium_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 4). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.demetrium_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 5). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.agate_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 6). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.darium_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 7). Higher component levels can roll more crystals per operation and higher tiers, up to Termurium Crystal (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.termurium_crystal": "Bonus crystal from Miner and Compact Miner operations (tier 8), the highest crystal tier.",
+
   "item.infinity_nexus_miner.amber_crystal": "Amber Crystal",
   "item.infinity_nexus_miner.marine_crystal": "Marine Crystal",
   "item.infinity_nexus_miner.citrium_crystal": "Citrine Crystal",

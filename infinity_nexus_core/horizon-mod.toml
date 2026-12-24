@@ -13,7 +13,7 @@ side = "both"
 capabilities = ["registries"]
 
 [wasm]
-sha512 = "2ebc36918fa9d91f4bab6cca292b6c8ca34d29a4c7e4698fada4e81248e2f1258c31fe57cac7697c3017a9f747b81646c8a4d8f804793a83f0e33cacc2e09fc6"
+sha512 = "9eed8e12155f667135dfbcc127888d17179b2efeeb783df86e4f02ea4ad039cf3dec5bcbe96293d9d9c3d568a0d968abebb46eb5088d7619e340615fb7ca2d29"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
 
 # A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro

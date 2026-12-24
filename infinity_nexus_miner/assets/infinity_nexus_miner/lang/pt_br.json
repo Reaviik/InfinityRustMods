@@ -9,6 +9,18 @@
   "infinity_nexus_mod.jei_information": "§9Esta máquina precisa de um componente para funcionar.",
   "item.infinity_nexus_miner.crystal_description": "§9Este item é obtido atraves da mineradora tier",
 
+  "jei_horizon.info.infinity_nexus_miner.miner": "Mineradora multibloco. Precisa de um componente do Infinity Nexus Core, combustível e uma estrutura válida (pressione A para montar). Minera blocos com receita de mineração aplicando Fortune e sorteia cristais bônus.",
+  "jei_horizon.info.infinity_nexus_miner.compact_miner": "Mineradora compacta de bloco único. Coloque um Núcleo de Dados com minérios completos (256/256) no slot de Núcleo de Dados; cada operação minera um minério completo aleatório no tier da máquina, com itens extras nos tiers 4-9.",
+  "jei_horizon.info.infinity_nexus_miner.data_core": "Armazena até 16 minérios para a Mineradora Compacta. Clique direito em um minério para registrá-lo; quebrar minérios com o Núcleo de Dados no inventário conta até 256/256 por minério. Só minérios completos são minerados.",
+  "jei_horizon.info.infinity_nexus_miner.amber_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 1). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.marine_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 2). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.citrium_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 3). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.rubium_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 4). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.demetrium_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 5). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.agate_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 6). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.darium_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 7). Componentes de nível mais alto podem sortear mais cristais por operação e tiers maiores, até o Cristal de Termúrio (tier 8).",
+  "jei_horizon.info.infinity_nexus_miner.termurium_crystal": "Cristal bônus das operações da Mineradora e da Mineradora Compacta (tier 8), o maior tier de cristal.",
+
   "item.infinity_nexus_miner.amber_crystal": "Crystal de Ambar",
   "item.infinity_nexus_miner.marine_crystal": "Crystal Marinho",
   "item.infinity_nexus_miner.citrium_crystal": "Crystal de Citrino",

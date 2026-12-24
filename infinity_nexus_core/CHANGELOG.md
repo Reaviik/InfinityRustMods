@@ -7,6 +7,8 @@
 //New
 
 ### V: 1.0.1
+**Fix**:
+- Fixed Infinity Component durability use being rejected by block entity writeback, which stalled Miner and Compact Miner progress.
 **Change**:
 - Updated to 26.4.1
 

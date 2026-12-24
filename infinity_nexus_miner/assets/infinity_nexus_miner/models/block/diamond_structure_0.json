@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "infinity_nexus_miner:block/miner/miner_6",
-		"particle": "infinity_nexus_miner:block/diamond_structure_base"
+		"particle": "minecraft:block/diamond_block"
 	},
 	"elements": [
 		{

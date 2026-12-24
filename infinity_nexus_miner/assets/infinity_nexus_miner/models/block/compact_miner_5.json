@@ -2,7 +2,7 @@
   "format_version": "1.21.11",
   "credit": "Made with Blockbench",
   "textures": {
-    "4": "infinity_nexus_miner:block/quartz_structure_base",
+    "4": "minecraft:block/quartz_block_side",
     "2": "infinity_nexus_miner:block/compact_miner/miner_5",
     "particle": "infinity_nexus_miner:block/compact_miner/miner_5"
   },

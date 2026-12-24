@@ -2,7 +2,7 @@
 	"credit": "Made with Blockbench",
 	"textures": {
 		"0": "infinity_nexus_miner:block/miner/miner_2",
-		"particle": "infinity_nexus_miner:block/copper_structure_base"
+		"particle": "minecraft:block/copper_block"
 	},
 	"elements": [
 		{
