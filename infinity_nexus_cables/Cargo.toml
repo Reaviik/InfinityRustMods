@@ -1,6 +1,6 @@
 [package]
 name = "mod-infinity_nexus_cables"
-version = "1.0.1"
+version = "1.0.2"
 edition = "2024"
 
 [dependencies]
@@ -20,4 +20,4 @@ horizon-mod-api = { path = "../infinity_nexus_core/.horizon/sdk/api/crates/horiz
 
 # The SDK build this mod is made for: `cargo horizon-mod update` moves it.
 [package.metadata.horizon]
-sdk = "fe2aeab55844548807f4d4569ef6d4eae54906b1"
+sdk = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"

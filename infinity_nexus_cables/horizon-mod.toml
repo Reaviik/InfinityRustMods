@@ -1,6 +1,6 @@
 id = "infinity_nexus_cables"
 name = "Infinity Nexus Cables"
-version = "1.0.1"
+version = "1.0.2"
 description = "Infinity Nexus Cables: addon do ecossistema Infinity Nexus construido sobre o Infinity Nexus Core."
 authors = ["Reavik"]
 license = "MIT"
@@ -19,9 +19,9 @@ capabilities = ["registries"]
 infinity_nexus_core = "^1"
 
 [wasm]
-sha512 = "f54c345722fcd098080a66b69647a636171cbc4c93bcf54fc09dd0b20fb03f28052a6a87a2c84acd9f20d74f060fdddff1c1784c74a694a1c4aa2e0270cc2e80"
+sha512 = "db2d19bce49d630de521c0e28f075979b49131d90e19b7f1b3c86bc4df669facde536e161642fd417d8fbff45fed1caa42845c35f418dd2502f1042a4351a788"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
-linked = { infinity_nexus_core = "9eed8e12155f667135dfbcc127888d17179b2efeeb783df86e4f02ea4ad039cf3dec5bcbe96293d9d9c3d568a0d968abebb46eb5088d7619e340615fb7ca2d29" }
+linked = { infinity_nexus_core = "a56e7de72341857cd9c067c03ac2ec33431bd26cbdccf856cae8e934d03b03ab3bca9caebb926a6e4340b4f58da4d2bde28c8acd75b220df05e2515814499402" }
 
 # A tabela [wasm] (sha512 + toolchain) e escrita automaticamente pelo primeiro
 # `cargo horizon-mod build --wasm`. Nao edite a mao.

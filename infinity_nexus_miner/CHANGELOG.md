@@ -6,6 +6,12 @@
 
 //New
 
+### V: 1.0.3
+**Change**:
+- Code polish and minimal fixes.
+
+---
+
 ### V: 1.0.2
 **Add**:
 - JEI information pages for the Miner, Compact Miner, Data Core and crystals (English, Brazilian Portuguese and Simplified Chinese).

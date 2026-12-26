@@ -6,6 +6,12 @@
 
 //New
 
+### V: 1.0.2
+**Change**:
+- Code polish and minimal fixes.
+
+---
+
 ### V: 1.0.1
 **Fix**:
 - Fixed Infinity Component durability use being rejected by block entity writeback, which stalled Miner and Compact Miner progress.
