@@ -14,10 +14,10 @@ mod text;
 
 use mod_api::{
     BlocksEvent, ComponentTypesEvent, ConfigLoadingEvent, ConfigReloadingEvent, Hooks, HostSide,
-    HostTransaction, ItemPlace, ItemStack, ItemsEvent, LegacyRandom, ModContainer,
-    ModEnergyBuffer, PlayerDestroyedBlockEvent, RandomSource, RegisterConfigsEvent,
+    HostTransaction, ItemPlace, ItemsEvent, ModContainer,
+    ModEnergyBuffer, PlayerDestroyedBlockEvent, RegisterConfigsEvent,
     RegisterRuntimeSpritesEvent, Registrar, RegistrationContext, ServerHost, ServerStartedEvent,
-    Tag, TagsUpdatedEvent,
+    TagsUpdatedEvent,
 };
 
 fn menu_id(compact: bool) -> String {
@@ -54,52 +54,6 @@ fn register_machine(r: &mut dyn Registrar, block_id: &str, compact: bool) {
     let kind = r.block_entity_type(kind_id).blocks(&[kind_id]).build();
     if let Err(error) = r.block_entity_part(&kind, miner::MinerPart::new(compact)) {
         let _ = error;
-    }
-}
-
-/// 1.7.10 `AbstractMachineBlock.breakBlock`: o conteudo do inventario do bloco
-/// vira item no chao. `event.block_entity` e o `saveWithoutMetadata`, com a
-/// lista `Items` no formato vanilla (`Slot` + id/count/components).
-fn drop_machine_inventory(host: &mut dyn ServerHost, event: &PlayerDestroyedBlockEvent) {
-    let Some(name) = host.block_state_string(event.state) else {
-        return;
-    };
-    let id = recipes::block_id_of(&name);
-    if id != content::MINER && id != content::COMPACT_MINER {
-        return;
-    }
-    let Some(data) = event.block_entity.as_ref() else {
-        return;
-    };
-    let Some(Tag::List(entries)) = data.get(&"Items".into()) else {
-        return;
-    };
-    let Some(level) = host.level(host.dimension()) else {
-        return;
-    };
-    let [x, y, z] = event.pos;
-    for entry in entries {
-        let Tag::Compound(entry) = entry else {
-            continue;
-        };
-        let Some(stack) = ItemStack::from_saved_nbt(&*host, entry) else {
-            continue;
-        };
-        let mut rng = level
-            .random(&*host)
-            .unwrap_or_else(|| LegacyRandom::new(0));
-        let ox = f64::from(rng.next_float() * 0.8 + 0.1);
-        let oy = f64::from(rng.next_float() * 0.8 + 0.1);
-        let oz = f64::from(rng.next_float() * 0.8 + 0.1);
-        let _ = level.set_random(&mut *host, rng);
-        let _ = level.spawn_item(
-            &mut *host,
-            f64::from(x) + ox,
-            f64::from(y) + oy,
-            f64::from(z) + oz,
-            stack,
-            10,
-        );
     }
 }
 
@@ -175,14 +129,12 @@ impl Hooks for Mod {
         recipes::preload(&*host);
     }
 
-    /// Bloco quebrado pelo jogador: os mineradores derrubam o conteudo do inventario
-    /// (1.7.10 `AbstractMachineBlock.breakBlock`) e o minerio soma 1 no Data Core.
+    // Horizon already spills the machine inventory. Keep the Data Core hook.
     fn player_destroyed_block(
         &self,
         host: &mut dyn ServerHost,
         event: &mut PlayerDestroyedBlockEvent,
     ) {
-        drop_machine_inventory(host, event);
         let Some(ore_key) = recipes::ore_key_for_block(&*host, event.state) else {
             return;
         };

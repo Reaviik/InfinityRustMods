@@ -44,18 +44,6 @@ pub fn is_structure_stack(host: &dyn Host, stack: &ItemStack) -> bool {
         .any(|key| *key == stack.item())
 }
 
-/// `MinerTierStructure.isStructureBlock`: `structural_block` ou um dos 9 blocos.
-fn is_structure_block(host: &dyn Host, state: mod_api::BlockState) -> bool {
-    let Some(id) = state_block_id(host, state) else {
-        return false;
-    };
-    if id == content::STRUCTURAL_BLOCK {
-        return true;
-    }
-    (1..=9).any(|tier| content::structure_block_id(tier).as_deref() == Some(id.as_str()))
-}
-
-/// Posicoes da estrutura (sem repeticao, na ordem de geracao).
 fn structure_positions(center: [i32; 3], radius: i32, height: i32) -> Vec<[i32; 3]> {
     let [cx, cy, cz] = center;
     let mut positions = Vec::new();
@@ -216,7 +204,7 @@ pub fn has_structure(
                 continue;
             }
             let id = state_block_id(&*host, state);
-            if !is_air_id(id.as_deref()) && !is_structure_block(&*host, state) {
+            if !is_air_id(id.as_deref()) && id.as_deref() != Some(content::STRUCTURAL_BLOCK) {
                 return false;
             }
         }
@@ -244,6 +232,13 @@ pub fn has_structure(
         return false;
     };
     let handler = RestrictedItemStackHandler::new(items.len());
+    // A partial tier upgrade must never consume blocks or overwrite the old frame.
+    let ready = handler.get_item(items, STRUCTURE_SLOT)
+        .is_some_and(|stack| stack.item() == required_item && stack.count() as usize >= missing.len());
+    if !ready {
+        infinity_nexus_core::release_handler(handler);
+        return false;
+    }
     let mut complete = true;
     for &p in &missing {
         let has_block = handler
