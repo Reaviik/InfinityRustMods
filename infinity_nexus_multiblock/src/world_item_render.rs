@@ -82,18 +82,26 @@ pub fn pos_hash(pos: [i32; 3]) -> i32 {
         .wrapping_add(x)
 }
 
-/// `facing.toYRot()` (norte=0, leste=90, sul=180, oeste=270) negado, como
+/// `facing.toYRot()` negado, como
 /// `poseStack.rotate(Axis.YP.rotationDegrees(yRot))` no `submit` Java.
+///
+/// `Direction.toYRot()` do Minecraft usa sul=0, oeste=90, norte=180, leste=270
+/// (yaw de entidade), ou seja `facing_degrees (variante y do blockstate) + 180`
+/// mod 360. `facing_degrees` do `client_model` e' a rotacao do blockstate
+/// (norte=0, leste=90, sul=180, oeste=270) e nao pode ser usada direto aqui:
+/// isso deixava os `world_items` 180 graus opostos ao controlador.
 pub fn y_rotation_degrees(facing: Option<&str>) -> f32 {
-    -crate::client_model::facing_degrees(facing)
+    let to_y_rot = (crate::client_model::facing_degrees(facing) + 180.0) % 360.0;
+    -to_y_rot
 }
 
 /// `MultiblockControllerBlockEntity.getVisualRotationYInDegrees()`:
 /// `facing.getOpposite().toYRot()`, passado como `owner_yaw` do
-/// `BlockEntityDrawContext::item`.
+/// `BlockEntityDrawContext::item`. Pela convencao de `toYRot`, isso e'
+/// exatamente a rotacao `y` do blockstate do `facing` (norte=0, leste=90,
+/// sul=180, oeste=270).
 pub fn owner_yaw_degrees(facing: Option<&str>) -> f32 {
-    let degrees = crate::client_model::facing_degrees(facing);
-    (degrees + 180.0) % 360.0
+    crate::client_model::facing_degrees(facing)
 }
 
 /// `elapsed = state.gameTime + state.partialTicks` (double no Java).
@@ -627,7 +635,7 @@ mod tests {
             vec![
                 Event::Push,
                 Event::Translate([0.5, 0.5, 0.5]),
-                Event::Rotate([0.0, 1.0, 0.0], -90.0, [0.0, 0.0, 0.0]),
+                Event::Rotate([0.0, 1.0, 0.0], -270.0, [0.0, 0.0, 0.0]),
                 Event::Translate([0.25, 0.5, -0.5]),
                 Event::Translate([0.1, 0.2, 0.3]),
                 Event::Rotate([1.0, 0.0, 0.0], 10.0, [0.0, 0.0, 0.0]),
@@ -638,7 +646,7 @@ mod tests {
                 Event::Item {
                     stack: stack.clone(),
                     display: mod_api::ItemDisplayContext::Fixed,
-                    owner_yaw: Some(270.0),
+                    owner_yaw: Some(90.0),
                     seed: pos_hash(pos),
                 },
                 Event::Pop,
@@ -832,17 +840,19 @@ mod tests {
 
     #[test]
     fn facing_y_rotation_owner_yaw_and_display_context() {
-        assert_eq!(y_rotation_degrees(Some("north")), -0.0);
-        assert_eq!(y_rotation_degrees(Some("east")), -90.0);
-        assert_eq!(y_rotation_degrees(Some("south")), -180.0);
-        assert_eq!(y_rotation_degrees(Some("west")), -270.0);
-        assert_eq!(y_rotation_degrees(None), -0.0);
+        // Direction.toYRot(): sul=0, oeste=90, norte=180, leste=270 (negado).
+        assert_eq!(y_rotation_degrees(Some("north")), -180.0);
+        assert_eq!(y_rotation_degrees(Some("east")), -270.0);
+        assert_eq!(y_rotation_degrees(Some("south")), 0.0);
+        assert_eq!(y_rotation_degrees(Some("west")), -90.0);
+        assert_eq!(y_rotation_degrees(None), -180.0);
 
-        assert_eq!(owner_yaw_degrees(Some("north")), 180.0);
-        assert_eq!(owner_yaw_degrees(Some("east")), 270.0);
-        assert_eq!(owner_yaw_degrees(Some("south")), 0.0);
-        assert_eq!(owner_yaw_degrees(Some("west")), 90.0);
-        assert_eq!(owner_yaw_degrees(None), 180.0);
+        // facing.getOpposite().toYRot(): norte=0, leste=90, sul=180, oeste=270.
+        assert_eq!(owner_yaw_degrees(Some("north")), 0.0);
+        assert_eq!(owner_yaw_degrees(Some("east")), 90.0);
+        assert_eq!(owner_yaw_degrees(Some("south")), 180.0);
+        assert_eq!(owner_yaw_degrees(Some("west")), 270.0);
+        assert_eq!(owner_yaw_degrees(None), 0.0);
 
         assert_eq!(display_context(ItemDisplayContext::None), mod_api::ItemDisplayContext::None);
         assert_eq!(
