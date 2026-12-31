@@ -194,6 +194,11 @@ impl RestrictedItemStackHandler {
         let current = items.get(slot)?.as_ref()?;
         let amount_to_extract = amount.min(current.count());
         if amount_to_extract == 0 {
+            // Java: `copyWithCount(0)` devolve EMPTY, `shrink(0)` nao muda e
+            // `onContentsChanged(slot)` ainda roda fora de simulacao.
+            if !simulate {
+                self.notify_changed();
+            }
             return None;
         }
 
@@ -280,6 +285,9 @@ impl RestrictedItemStackHandler {
         let current = items.get(slot)?.as_ref()?;
         let amount_to_remove = amount.min(current.count());
         if amount_to_remove == 0 {
+            // Java: `copyWithCount(0)` devolve EMPTY, `shrink(0)` nao muda e
+            // `onContentsChanged(slot)` ainda roda em slot nao vazio.
+            self.notify_changed();
             return None;
         }
         let removed = copy_with_count(current, amount_to_remove)?;

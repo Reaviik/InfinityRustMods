@@ -1,0 +1,50 @@
+{
+  "type": "infinity_nexus_multiblock:multiblock",
+  "definition": "infinity_nexus_multiblock:teste_render",
+  "inputs": [
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    }
+  ],
+  "outputs": [
+    {
+      "type": "item",
+      "id": "minecraft:redstone_block",
+      "count": 1
+    }
+  ],
+  "time": 200
+}

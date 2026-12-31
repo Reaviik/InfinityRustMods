@@ -1,0 +1,441 @@
+{
+  "schema_version": 2,
+  "id": "infinity_nexus_multiblock:fabrica_de_voxel_cube",
+  "type": "recipe_exemple",
+  "recipe": {
+    "pattern": [
+      "ABA",
+      "BCB",
+      "ABA"
+    ],
+    "key": {
+      "A": "minecraft:gold_ingot",
+      "B": "minecraft:ender_pearl",
+      "C": "minecraft:redstone_block"
+    }
+  },
+  "textures": {
+    "front": "minecraft:block/stone",
+    "side": "minecraft:block/oak_planks",
+    "top": "minecraft:block/oak_log_top",
+    "bottom": "minecraft:block/oak_log_top",
+    "particle": "minecraft:block/stone",
+    "active": {
+      "front": "minecraft:block/smooth_stone",
+      "side": "minecraft:block/oak_log",
+      "top": "minecraft:block/oak_log_top",
+      "bottom": "minecraft:block/oak_log_top",
+      "particle": "minecraft:block/smooth_stone"
+    }
+  },
+  "item_slots": [
+    {
+      "id": "slot_0",
+      "role": "input",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "id": "slot_1",
+      "role": "input",
+      "x": 26,
+      "y": 16
+    },
+    {
+      "id": "slot_2",
+      "role": "input",
+      "x": 44,
+      "y": 16
+    },
+    {
+      "id": "slot_3",
+      "role": "input",
+      "x": 8,
+      "y": 34
+    },
+    {
+      "id": "slot_4",
+      "role": "input",
+      "x": 26,
+      "y": 34
+    },
+    {
+      "id": "slot_5",
+      "role": "input",
+      "x": 44,
+      "y": 34
+    },
+    {
+      "id": "slot_6",
+      "role": "input",
+      "x": 8,
+      "y": 52
+    },
+    {
+      "id": "slot_7",
+      "role": "input",
+      "x": 26,
+      "y": 52
+    },
+    {
+      "id": "slot_8",
+      "role": "input",
+      "x": 44,
+      "y": 52
+    },
+    {
+      "id": "slot_9",
+      "role": "output",
+      "x": 62,
+      "y": 16
+    },
+    {
+      "id": "slot_10",
+      "role": "component",
+      "limit": 1,
+      "x": 62,
+      "y": 52
+    },
+    {
+      "id": "slot_11",
+      "role": "fluid",
+      "x": 62,
+      "y": 34
+    }
+  ],
+  "capabilities": {
+    "energy": {
+      "id": "energy",
+      "capacity": 100000,
+      "max_receive": 10000
+    },
+    "fluids": [
+      {
+        "id": "fluid_0",
+        "capacity": 16000,
+        "max_receive": 1000
+      }
+    ]
+  },
+  "gui": {
+    "elements": [
+      {
+        "type": "entity",
+        "x": 82,
+        "y": 16,
+        "width": 54,
+        "height": 54
+      },
+      {
+        "type": "player_inventory",
+        "x": 8,
+        "y": 84,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "title",
+        "x": 8,
+        "y": 4,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "text",
+        "x": 8,
+        "y": 75,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "energy_bar",
+        "x": 158,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "energy",
+        "color": "0xFFFF0000"
+      },
+      {
+        "type": "fluid_bar",
+        "x": 148,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "fluid_0"
+      },
+      {
+        "type": "progress_bar",
+        "x": 138,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "color": "0xFF00AA00"
+      }
+    ]
+  },
+  "pattern": {
+    "anchor": "C",
+    "layers": [
+      [
+        "        DDD       DDD        ",
+        "       DFFFD     DFFFD       ",
+        "      DFFFFFD   DFFFFFD      ",
+        "      DFFFFFD   DFFFFFD      ",
+        "      DFFFFFD   DFFFFFD      ",
+        "       DFFFD     DFFFD       ",
+        "        DDD       DDD        ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "  DDD                   DDD  ",
+        " DFFFD                 DFFFD ",
+        "DFFFFFD               DFFFFFD",
+        "DFFFFFD   J   C   I   DFFFFFD",
+        "DFFFFFD               DFFFFFD",
+        " DFFFD                 DFFFD ",
+        "  DDD                   DDD  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        DDD       DDD        ",
+        "       DFFFD     DFFFD       ",
+        "      DFFFFFD   DFFFFFD      ",
+        "      DFFFFFD   DFFFFFD      ",
+        "      DFFFFFD   DFFFFFD      ",
+        "       DFFFD     DFFFD       ",
+        "        DDD       DDD        "
+      ],
+      [
+        "        NNN       LLL        ",
+        "       N   N     L   L       ",
+        "      N     N   L     L      ",
+        "     GG  U  N   L  S  GG     ",
+        "      N     N   L     L      ",
+        "       N   N     L   L       ",
+        "        NNN       LLL        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  HGH                   EGE  ",
+        " H   H                 E   E ",
+        "H     H               E     E",
+        "H  Q  H   B   A   B   E  P  E",
+        "H     H               E     E",
+        " H   H                 E   E ",
+        "  HHH                   EEE  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        MMM       OOO        ",
+        "       M   M     O   O       ",
+        "      M     M   O     O      ",
+        "     GG  T  M   O  R  GG     ",
+        "      M     M   O     O      ",
+        "       M   M     O   O       ",
+        "        MMM       OOO        "
+      ],
+      [
+        "        NNN       LLL        ",
+        "       N   N     L   L       ",
+        "      N     N   L     L      ",
+        "     GN     N   L     LG     ",
+        "      N     N   L     L      ",
+        "       N   N     L   L       ",
+        "        NNN       LLL        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  HHH                   EEE  ",
+        " H   H                 E   E ",
+        "H     H               E     E",
+        "H     H   B   B   B   E     E",
+        "H     H       V       E     E",
+        " H   H                 E   E ",
+        "  HHH                   EEE  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        MMM       OOO        ",
+        "       M   M     O   O       ",
+        "      M     M   O     O      ",
+        "     GM     M   O     OG     ",
+        "      M     M   O     O      ",
+        "       M   M     O   O       ",
+        "        MMM       OOO        "
+      ],
+      [
+        "        NNN       LLL        ",
+        "       N   N     L   L       ",
+        "      N     N   L     L      ",
+        "     GN     N   L     LG     ",
+        "      N     N   L     L      ",
+        "       N   N     L   L       ",
+        "        NNN       LLL        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  HHH                   EEE  ",
+        " H   H                 E   E ",
+        "H     H               E     E",
+        "H     H   B   B   B   E     E",
+        "H     H               E     E",
+        " H   H                 E   E ",
+        "  HHH                   EEE  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        MMM       OOO        ",
+        "       M   M     O   O       ",
+        "      M     M   O     O      ",
+        "     GM     M   O     OG     ",
+        "      M     M   O     O      ",
+        "       M   M     O   O       ",
+        "        MMM       OOO        "
+      ],
+      [
+        "        NNN       LLL        ",
+        "       N   N     L   L       ",
+        "      N     N   L     L      ",
+        "     GN     N   L     LG     ",
+        "      N     N   L     L      ",
+        "       N   N     L   L       ",
+        "        NNN       LLL        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  HHH                   EEE  ",
+        " H   H                 E   E ",
+        "H     H               E     E",
+        "H     H   B   B   B   E     E",
+        "H     H               E     E",
+        " H   H                 E   E ",
+        "  HHH                   EEE  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        MMM       OOO        ",
+        "       M   M     O   O       ",
+        "      M     M   O     O      ",
+        "     GM     M   O     OG     ",
+        "      M     M   O     O      ",
+        "       M   M     O   O       ",
+        "        MMM       OOO        "
+      ],
+      [
+        "        NNN       LLL        ",
+        "       N   N     L   L       ",
+        "      N     N   L     L      ",
+        "     GN     N   L     LG     ",
+        "      N     N   L     L      ",
+        "       N   N     L   L       ",
+        "        NNN       LLL        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  HHH                   EEE  ",
+        " H   H                 E   E ",
+        "H     H   B       B   E     E",
+        "H     H   B   B   B   E     E",
+        "H     H   B       B   E     E",
+        " H   H                 E   E ",
+        "  HHH                   EEE  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        MMM       OOO        ",
+        "       M   M     O   O       ",
+        "      M     M   O     O      ",
+        "     GM     M   O     OG     ",
+        "      M     M   O     O      ",
+        "       M   M     O   O       ",
+        "        MMM       OOO        "
+      ],
+      [
+        "        DDD       DDD        ",
+        "       DFFFD     DFFFD       ",
+        "      DFFFFFD   DFFFFFD      ",
+        "     GDFFFFFD   DFFFFFDG     ",
+        "      DFFFFFD   DFFFFFD      ",
+        "       DFFFD     DFFFD       ",
+        "        DDD       DDD        ",
+        "                             ",
+        "                             ",
+        "   G                     G   ",
+        "  DDD                   DDD  ",
+        " DFFFD                 DFFFD ",
+        "DFFFFFD   B       B   DFFFFFD",
+        "DFFFFFD      BBB      DFFFFFD",
+        "DFFFFFD   B       B   DFFFFFD",
+        " DFFFD                 DFFFD ",
+        "  DDD                   DDD  ",
+        "                             ",
+        "                             ",
+        "                             ",
+        "        DDD       DDD        ",
+        "       DFFFD     DFFFD       ",
+        "      DFFFFFD   DFFFFFD      ",
+        "     GDFFFFFD   DFFFFFDG     ",
+        "      DFFFFFD   DFFFFFD      ",
+        "       DFFFD     DFFFD       ",
+        "        DDD       DDD        "
+      ],
+      [
+        "                             ",
+        "                             ",
+        "         G         G         ",
+        "     GGGGGG       GGGGGG     ",
+        "         G         G         ",
+        "        BBB       BBB        ",
+        "         B         B         ",
+        "         B         B         ",
+        "         B         B         ",
+        "   G     B         B     G   ",
+        "   G     B         B     G   ",
+        "   G     B         B     G   ",
+        "   G B   BB       BB   B G   ",
+        "  GGGBBBBBBBBBBBBBBBBBBBGGG  ",
+        "   G B   BB       BB   B G   ",
+        "         B         B         ",
+        "         B         B         ",
+        "         B         B         ",
+        "         B         B         ",
+        "         B         B         ",
+        "         B         B         ",
+        "        BBB       BBB        ",
+        "         G         G         ",
+        "     GGGGGG       GGGGGG     ",
+        "         G         G         ",
+        "                             ",
+        "                             "
+      ]
+    ],
+    "matchers": {
+      "A": "minecraft:waxed_copper_block",
+      "B": "minecraft:smooth_stone",
+      "D": "minecraft:green_concrete",
+      "E": "minecraft:purple_stained_glass",
+      "F": "minecraft:quartz_block",
+      "G": "minecraft:waxed_copper_grate",
+      "H": "minecraft:green_stained_glass",
+      "I": "minecraft:waxed_copper_bulb",
+      "J": "minecraft:waxed_cut_copper",
+      "L": "minecraft:yellow_stained_glass",
+      "M": "minecraft:orange_stained_glass",
+      "N": "minecraft:blue_stained_glass",
+      "O": "minecraft:white_stained_glass",
+      "P": "minecraft:amethyst_block",
+      "Q": "minecraft:chiseled_quartz_block",
+      "R": "minecraft:polished_andesite",
+      "S": "minecraft:polished_deepslate",
+      "T": "minecraft:polished_granite",
+      "U": "minecraft:polished_diorite",
+      "V": {
+        "block": "minecraft:lever",
+        "state": {
+          "powered": "true"
+        }
+      }
+    }
+  }
+}

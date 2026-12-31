@@ -6,6 +6,14 @@
 
 //New
 
+### V: 1.0.3
+**Fix**:
+- Item handler change notifications now fire when extracting or removing zero items outside simulation, matching the Java handler's `onContentsChanged` behavior.
+**Change**:
+- Rebuilt for Horizon 26.4.1 (SDK b7fad5b, API 0.2).
+
+---
+
 ### V: 1.0.2
 **Change**:
 - Code polish and minimal fixes.

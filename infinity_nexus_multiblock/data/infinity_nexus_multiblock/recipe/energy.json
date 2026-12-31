@@ -1,0 +1,28 @@
+{
+  "type": "infinity_nexus_multiblock:multiblock",
+  "definition": "infinity_nexus_multiblock:fussion_reactor",
+  "inputs": [
+    {
+      "type": "fluid",
+      "ingredient": "minecraft:water",
+      "amount": 1000
+    },
+    {
+      "type": "item",
+      "ingredient": "minecraft:redstone"
+    }
+  ],
+  "outputs": [
+    {
+      "type": "item",
+      "id": "minecraft:iron_nugget",
+      "count": 1,
+      "chance": 0.3
+    },
+    {
+      "type": "energy",
+      "amount": 1000000
+    }
+  ],
+  "time": 120
+}

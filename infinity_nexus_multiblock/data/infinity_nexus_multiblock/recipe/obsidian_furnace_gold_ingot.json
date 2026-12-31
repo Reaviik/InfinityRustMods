@@ -1,0 +1,18 @@
+{
+  "type": "infinity_nexus_multiblock:multiblock",
+  "definition": "infinity_nexus_multiblock:obsidian_furnace",
+  "inputs": [
+    {
+      "type": "item",
+      "ingredient": "minecraft:raw_gold"
+    }
+  ],
+  "outputs": [
+    {
+      "type": "item",
+      "id": "minecraft:gold_ingot",
+      "count": 1
+    }
+  ],
+  "time": 50
+}

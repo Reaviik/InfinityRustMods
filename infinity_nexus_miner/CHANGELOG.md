@@ -6,6 +6,12 @@
 
 //New
 
+### V: 1.0.4
+**Change**:
+- Rebuilt for Horizon 26.4.1 (SDK b7fad5b, API 0.2) against Infinity Nexus Core 1.0.3.
+
+---
+
 ### V: 1.0.3
 **Change**:
 - Code polish and minimal fixes.

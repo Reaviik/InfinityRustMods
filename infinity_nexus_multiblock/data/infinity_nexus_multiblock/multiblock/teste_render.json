@@ -1,0 +1,589 @@
+{
+  "schema_version": 2,
+  "id": "infinity_nexus_multiblock:teste_render",
+  "type": "recipe_exemple",
+  "item_slots": [
+    {
+      "id": "slot_0",
+      "role": "input",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "id": "slot_1",
+      "role": "input",
+      "x": 26,
+      "y": 16
+    },
+    {
+      "id": "slot_2",
+      "role": "input",
+      "x": 44,
+      "y": 16
+    },
+    {
+      "id": "slot_3",
+      "role": "input",
+      "x": 8,
+      "y": 34
+    },
+    {
+      "id": "slot_4",
+      "role": "input",
+      "x": 26,
+      "y": 34
+    },
+    {
+      "id": "slot_5",
+      "role": "input",
+      "x": 44,
+      "y": 34
+    },
+    {
+      "id": "slot_6",
+      "role": "input",
+      "x": 8,
+      "y": 52
+    },
+    {
+      "id": "slot_7",
+      "role": "input",
+      "x": 26,
+      "y": 52
+    },
+    {
+      "id": "slot_8",
+      "role": "input",
+      "x": 44,
+      "y": 52
+    },
+    {
+      "id": "slot_9",
+      "role": "output",
+      "x": 116,
+      "y": 34
+    }
+  ],
+  "capabilities": {
+    "energy": {
+      "id": "energy",
+      "capacity": 100000,
+      "max_receive": 10000
+    }
+  },
+  "gui": {
+    "elements": [
+      {
+        "type": "progress_bar",
+        "x": 151,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "color": "0xFF00AA00"
+      },
+      {
+        "type": "info_button",
+        "x": 151,
+        "y": 4,
+        "width": 8,
+        "height": 8,
+        "text": "I",
+        "color": "0xFF55FF55"
+      },
+      {
+        "type": "energy_bar",
+        "x": 160,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "energy",
+        "color": "0xFFFF0000"
+      },
+      {
+        "type": "title",
+        "x": 8,
+        "y": 4,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "text",
+        "x": 8,
+        "y": 71,
+        "text": "Inventário",
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "player_inventory",
+        "x": 8,
+        "y": 84,
+        "color": "404040",
+        "shadow": false
+      }
+    ]
+  },
+  "world_items": [
+    {
+      "id": "input_nw",
+      "slot": "slot_0",
+      "render_type": "fixed",
+      "pos": [-3, 1, -8],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [1.4779, 0.1875, -0.6747], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [3, 0.375, -0.7123], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [4.3192, 0.5625, -0.1847], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [5.25, 0.75, 0.75], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [5.6948, 0.9375, 1.8838], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [5.6517, 1.125, 3], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [5.2048, 1.3125, 3.9133], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [4.5, 1.5, 4.5], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [3.7103, 1.6875, 4.7149], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [3, 1.875, 4.591], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [2.4926, 2.0625, 4.2249], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [2.25, 2.25, 3.75], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [2.2651, 2.4375, 3.3044], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [2.4697, 2.625, 3], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [2.755, 2.8125, 2.8985], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [3, 3, 3], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_n",
+      "slot": "slot_1",
+      "render_type": "fixed",
+      "pos": [0, 1, -9],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [1.4351, 0.1875, 0.5355], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [2.4749, 0.375, 1.5251], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [3.0026, 0.5625, 2.7563], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [3, 0.75, 4], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [2.5407, 0.9375, 5.0524], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [1.7678, 1.125, 5.7678], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [0.861, 1.3125, 6.0787], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [0, 1.5, 6], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [-0.6697, 1.6875, 5.6168], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [-1.0607, 1.875, 5.0607], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [-1.1548, 2.0625, 4.4784], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [-1, 2.25, 4], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [-0.6929, 2.4375, 3.713], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [-0.3536, 2.625, 3.6464], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [-0.0957, 2.8125, 3.769], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [0, 3, 4], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_ne",
+      "slot": "slot_2",
+      "render_type": "fixed",
+      "pos": [3, 1, -8],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [0.6747, 0.1875, 1.4779], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [0.7123, 0.375, 3], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [0.1847, 0.5625, 4.3192], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [-0.75, 0.75, 5.25], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [-1.8838, 0.9375, 5.6948], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [-3, 1.125, 5.6517], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [-3.9133, 1.3125, 5.2048], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [-4.5, 1.5, 4.5], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [-4.7149, 1.6875, 3.7103], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [-4.591, 1.875, 3], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [-4.2249, 2.0625, 2.4926], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [-3.75, 2.25, 2.25], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [-3.3044, 2.4375, 2.2651], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [-3, 2.625, 2.4697], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [-2.8985, 2.8125, 2.755], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [-3, 3, 3], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_w",
+      "slot": "slot_3",
+      "render_type": "fixed",
+      "pos": [-4, 1, -5],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [0.5355, 0.1875, -1.4351], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [1.5251, 0.375, -2.4749], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [2.7563, 0.5625, -3.0026], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [4, 0.75, -3], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [5.0524, 0.9375, -2.5407], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [5.7678, 1.125, -1.7678], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [6.0787, 1.3125, -0.861], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [6, 1.5, 0], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [5.6168, 1.6875, 0.6697], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [5.0607, 1.875, 1.0607], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [4.4784, 2.0625, 1.1548], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [4, 2.25, 1], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [3.713, 2.4375, 0.6929], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [3.6464, 2.625, 0.3536], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [3.769, 2.8125, 0.0957], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [4, 3, 0], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_center",
+      "slot": "slot_4",
+      "render_type": "fixed",
+      "pos": [0, 1, -5],
+      "size": 0.8,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.22, 0], "scale": 1.08 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.25, "offset": [0, 0.75, 0], "rotation": [0, 90, 0], "scale": 1.075 },
+          { "progress": 0.5, "offset": [0, 1.5, 0], "rotation": [0, 180, 0], "scale": 1.15 },
+          { "progress": 0.75, "offset": [0, 2.25, 0], "rotation": [0, 270, 0], "scale": 1.225 },
+          { "progress": 1, "offset": [0, 3, 0], "rotation": [0, 360, 0], "scale": 1.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_e",
+      "slot": "slot_5",
+      "render_type": "fixed",
+      "pos": [4, 1, -5],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [-0.5355, 0.1875, 1.4351], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [-1.5251, 0.375, 2.4749], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [-2.7563, 0.5625, 3.0026], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [-4, 0.75, 3], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [-5.0524, 0.9375, 2.5407], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [-5.7678, 1.125, 1.7678], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [-6.0787, 1.3125, 0.861], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [-6, 1.5, 0], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [-5.6168, 1.6875, -0.6697], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [-5.0607, 1.875, -1.0607], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [-4.4784, 2.0625, -1.1548], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [-4, 2.25, -1], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [-3.713, 2.4375, -0.6929], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [-3.6464, 2.625, -0.3536], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [-3.769, 2.8125, -0.0957], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [-4, 3, 0], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_sw",
+      "slot": "slot_6",
+      "render_type": "fixed",
+      "pos": [-3, 1, -2],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [-0.6747, 0.1875, -1.4779], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [-0.7123, 0.375, -3], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [-0.1847, 0.5625, -4.3192], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [0.75, 0.75, -5.25], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [1.8838, 0.9375, -5.6948], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [3, 1.125, -5.6517], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [3.9133, 1.3125, -5.2048], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [4.5, 1.5, -4.5], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [4.7149, 1.6875, -3.7103], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [4.591, 1.875, -3], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [4.2249, 2.0625, -2.4926], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [3.75, 2.25, -2.25], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [3.3044, 2.4375, -2.2651], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [3, 2.625, -2.4697], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [2.8985, 2.8125, -2.755], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [3, 3, -3], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_s",
+      "slot": "slot_7",
+      "render_type": "fixed",
+      "pos": [0, 1, -1],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [-1.4351, 0.1875, -0.5355], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [-2.4749, 0.375, -1.5251], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [-3.0026, 0.5625, -2.7563], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [-3, 0.75, -4], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [-2.5407, 0.9375, -5.0524], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [-1.7678, 1.125, -5.7678], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [-0.861, 1.3125, -6.0787], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [0, 1.5, -6], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [0.6697, 1.6875, -5.6168], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [1.0607, 1.875, -5.0607], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [1.1548, 2.0625, -4.4784], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [1, 2.25, -4], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [0.6929, 2.4375, -3.713], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [0.3536, 2.625, -3.6464], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [0.0957, 2.8125, -3.769], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [0, 3, -4], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    },
+    {
+      "id": "input_se",
+      "slot": "slot_8",
+      "render_type": "fixed",
+      "pos": [3, 1, -2],
+      "size": 0.6,
+      "spin": [0, 1.5, 0],
+      "idle": {
+        "loop": true,
+        "duration": 80,
+        "easing": "ease_in_out",
+        "keyframes": [
+          { "time": 0, "offset": [0, 0, 0], "scale": 1.0 },
+          { "time": 40, "offset": [0, 0.12, 0], "scale": 1.04 },
+          { "time": 80, "offset": [0, 0, 0], "scale": 1.0 }
+        ]
+      },
+      "crafting": {
+        "easing": "linear",
+        "keyframes": [
+          { "progress": 0, "offset": [0, 0, 0], "rotation": [0, 0, 0], "scale": 1 },
+          { "progress": 0.0625, "offset": [-1.4779, 0.1875, 0.6747], "rotation": [0, 22.5, 0], "scale": 0.9973 },
+          { "progress": 0.125, "offset": [-3, 0.375, 0.7123], "rotation": [0, 45, 0], "scale": 0.9891 },
+          { "progress": 0.1875, "offset": [-4.3192, 0.5625, 0.1847], "rotation": [0, 67.5, 0], "scale": 0.9754 },
+          { "progress": 0.25, "offset": [-5.25, 0.75, -0.75], "rotation": [0, 90, 0], "scale": 0.9563 },
+          { "progress": 0.3125, "offset": [-5.6948, 0.9375, -1.8838], "rotation": [0, 112.5, 0], "scale": 0.9316 },
+          { "progress": 0.375, "offset": [-5.6517, 1.125, -3], "rotation": [0, 135, 0], "scale": 0.9016 },
+          { "progress": 0.4375, "offset": [-5.2048, 1.3125, -3.9133], "rotation": [0, 157.5, 0], "scale": 0.866 },
+          { "progress": 0.5, "offset": [-4.5, 1.5, -4.5], "rotation": [0, 180, 0], "scale": 0.825 },
+          { "progress": 0.5625, "offset": [-3.7103, 1.6875, -4.7149], "rotation": [0, 202.5, 0], "scale": 0.7785 },
+          { "progress": 0.625, "offset": [-3, 1.875, -4.591], "rotation": [0, 225, 0], "scale": 0.7266 },
+          { "progress": 0.6875, "offset": [-2.4926, 2.0625, -4.2249], "rotation": [0, 247.5, 0], "scale": 0.6691 },
+          { "progress": 0.75, "offset": [-2.25, 2.25, -3.75], "rotation": [0, 270, 0], "scale": 0.6063 },
+          { "progress": 0.8125, "offset": [-2.2651, 2.4375, -3.3044], "rotation": [0, 292.5, 0], "scale": 0.5379 },
+          { "progress": 0.875, "offset": [-2.4697, 2.625, -3], "rotation": [0, 315, 0], "scale": 0.4641 },
+          { "progress": 0.9375, "offset": [-2.755, 2.8125, -2.8985], "rotation": [0, 337.5, 0], "scale": 0.3848 },
+          { "progress": 1, "offset": [-3, 3, -3], "rotation": [0, 360, 0], "scale": 0.3 }
+        ]
+      }
+    }
+  ],
+  "pattern": {
+    "anchor": "C",
+    "layers": [
+      [
+        "   FFFFF   ",
+        "  FFFIFFF  ",
+        " FIFFFFFIF ",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        "FIFFFIFFFIF",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        " FIFFFFFIF ",
+        "  FFFIFFF  ",
+        "   FFCFF   "
+      ],
+      [
+        "   F   F   ",
+        "  F     F  ",
+        " F       F ",
+        "F         F",
+        "           ",
+        "           ",
+        "           ",
+        "F         F",
+        " F       F ",
+        "  F     F  ",
+        "   F   F   "
+      ],
+      [
+        "           ",
+        "  F     F  ",
+        " F       F ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        " F       F ",
+        "  F     F  ",
+        "           "
+      ],
+      [
+        "           ",
+        "  F     F  ",
+        " F       F ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        " F       F ",
+        "  F     F  ",
+        "           "
+      ],
+      [
+        "           ",
+        "  F     F  ",
+        " F       F ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        " F       F ",
+        "  F     F  ",
+        "           "
+      ],
+      [
+        "           ",
+        "  F     F  ",
+        " F       F ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        "           ",
+        " F       F ",
+        "  F     F  ",
+        "           "
+      ],
+      [
+        "   FFFFF   ",
+        "  F     F  ",
+        " F       F ",
+        "F         F",
+        "F         F",
+        "F         F",
+        "F         F",
+        "F         F",
+        " F       F ",
+        "  F     F  ",
+        "   FFFFF   "
+      ],
+      [
+        "   FFFFF   ",
+        "  FFFFFFF  ",
+        " FFFFFFFFF ",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        "FFFFFFFFFFF",
+        " FFFFFFFFF ",
+        "  FFFFFFF  ",
+        "   FFFFF   "
+      ]
+    ],
+    "matchers": {
+      "F": "minecraft:iron_block",
+      "I": "minecraft:lodestone"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "neoforge:definition_type": "infinity_nexus_multiblock:controller",
+  "model": "infinity_nexus_multiblock:block/multiblock_controller",
+  "active_model": "infinity_nexus_multiblock:block/multiblock_controller_on",
+  "building_model": "infinity_nexus_multiblock:block/multiblock_controller_building"
+}

@@ -1,6 +1,6 @@
 [package]
 name = "mod-infinity_nexus_miner"
-version = "1.0.3"
+version = "1.0.4"
 edition = "2024"
 
 [dependencies]
@@ -17,4 +17,4 @@ infinity_nexus_core = { package = "mod-infinity_nexus_core", path = "../infinity
 
 # The SDK build this mod is made for: `cargo horizon-mod update` moves it.
 [package.metadata.horizon]
-sdk = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
+sdk = "b7fad5b4222906033b3a3621924169e9256b1eee"

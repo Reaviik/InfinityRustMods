@@ -1,0 +1,7 @@
+{
+  "title": "itemGroup.infinity_nexus_multiblock",
+  "icon": "infinity_nexus_multiblock:multiblock_controller",
+  "items": [
+    "infinity_nexus_multiblock:multiblock_controller"
+  ]
+}

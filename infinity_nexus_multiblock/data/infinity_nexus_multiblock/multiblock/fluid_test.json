@@ -1,0 +1,68 @@
+{
+  "schema_version": 2,
+  "id": "infinity_nexus_multiblock:fluid_test",
+  "type": "storage_exemple",
+  "capability_ports": {
+    "item": [
+      "C"
+    ],
+    "energy": [
+      "C"
+    ],
+    "fluid": [
+      "P"
+    ]
+  },
+  "capabilities": {
+    "fluids": [
+      {
+        "id": "test_tank",
+        "capacity": 10000,
+        "max_receive": 1000,
+        "max_extract": 1000,
+        "filter": "minecraft:lava",
+        "port": "P"
+      }
+    ]
+  },
+  "gui": {
+    "elements": [
+      {
+        "type": "fluid_bar",
+        "x": 80,
+        "y": 16,
+        "width": 12,
+        "height": 54,
+        "capability": "test_tank"
+      },
+      {
+        "type": "player_inventory",
+        "x": 8,
+        "y": 84,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "title",
+        "x": 8,
+        "y": 4,
+        "color": "404040",
+        "shadow": false
+      }
+    ]
+  },
+  "pattern": {
+    "anchor": "C",
+    "layers": [
+      [
+        "AAA",
+        "ACA",
+        "APA"
+      ]
+    ],
+    "matchers": {
+      "A": "minecraft:stone",
+      "P": "minecraft:iron_block"
+    }
+  }
+}

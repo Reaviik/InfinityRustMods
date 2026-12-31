@@ -1,0 +1,285 @@
+{
+  "schema_version": 2,
+  "id": "infinity_nexus_multiblock:hephaestus_altar",
+  "type": "recipe_exemple",
+  "item_slots": [
+    {
+      "id": "slot_0",
+      "role": "input",
+      "x": 8,
+      "y": 16
+    },
+    {
+      "id": "slot_1",
+      "role": "input",
+      "x": 26,
+      "y": 16
+    },
+    {
+      "id": "slot_2",
+      "role": "input",
+      "x": 44,
+      "y": 16
+    },
+    {
+      "id": "slot_3",
+      "role": "input",
+      "x": 8,
+      "y": 34
+    },
+    {
+      "id": "slot_4",
+      "role": "input",
+      "x": 26,
+      "y": 34
+    },
+    {
+      "id": "slot_5",
+      "role": "input",
+      "x": 44,
+      "y": 34
+    },
+    {
+      "id": "slot_6",
+      "role": "input",
+      "x": 8,
+      "y": 52
+    },
+    {
+      "id": "slot_7",
+      "role": "input",
+      "x": 26,
+      "y": 52
+    },
+    {
+      "id": "slot_8",
+      "role": "input",
+      "x": 44,
+      "y": 52
+    },
+    {
+      "id": "slot_9",
+      "role": "output",
+      "x": 62,
+      "y": 16
+    },
+    {
+      "id": "slot_11",
+      "role": "fluid",
+      "x": 62,
+      "y": 52
+    }
+  ],
+  "capabilities": {
+    "energy": {
+      "id": "energy",
+      "capacity": 500000,
+      "max_receive": 10000
+    },
+    "fluids": [
+      {
+        "id": "fluid_0",
+        "capacity": 10000,
+        "max_receive": 1000,
+        "max_extract": 1000,
+        "filter": "kubejs:liquid_aureal",
+        "port": "1"
+      },
+      {
+        "id": "fluid_1",
+        "capacity": 10000,
+        "max_receive": 1000,
+        "max_extract": 1000,
+        "filter": "kubejs:liquid_souls",
+        "port": "2"
+      },
+      {
+        "id": "fluid_2",
+        "capacity": 10000,
+        "max_receive": 1000,
+        "max_extract": 1000,
+        "filter": "#c:experience",
+        "port": "3"
+      },
+      {
+        "id": "fluid_3",
+        "capacity": 10000,
+        "max_receive": 1000,
+        "max_extract": 1000,
+        "filter": "#c:blood",
+        "port": "4"
+      }
+    ]
+  },
+  "gui": {
+    "elements": [
+      {
+        "type": "fluid_bar",
+        "x": 148,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "fluid_0"
+      },
+      {
+        "type": "fluid_bar",
+        "x": 138,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "fluid_1"
+      },
+      {
+        "type": "fluid_bar",
+        "x": 128,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "fluid_2"
+      },
+      {
+        "type": "fluid_bar",
+        "x": 118,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "fluid_3"
+      },
+      {
+        "type": "player_inventory",
+        "x": 8,
+        "y": 84,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "title",
+        "x": 8,
+        "y": 4,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "text",
+        "x": 8,
+        "y": 75,
+        "color": "404040",
+        "shadow": false
+      },
+      {
+        "type": "energy_bar",
+        "x": 158,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "capability": "energy",
+        "color": "0xFFFF0000"
+      },
+      {
+        "type": "progress_bar",
+        "x": 108,
+        "y": 16,
+        "width": 8,
+        "height": 54,
+        "color": "0xFF00AA00"
+      }
+    ]
+  },
+  "pattern": {
+    "anchor": "C",
+    "layers": [
+      [
+        "   AAA   ",
+        " AAADAAA ",
+        " ADAAADA ",
+        "AAAAHAAAA",
+        "ADAHDHADA",
+        "AAAAHAAAA",
+        " ADAAADA ",
+        " AAADAAA ",
+        " 12AAA34 "
+      ],
+      [
+        "         ",
+        "    B    ",
+        "  BI IB  ",
+        "  I   I  ",
+        " B  J  B ",
+        "  I   I  ",
+        "  BI IB  ",
+        "    B    ",
+        "    C    "
+      ],
+      [
+        "         ",
+        "    E    ",
+        "  E   E  ",
+        "         ",
+        " E     E ",
+        "         ",
+        "  E   E  ",
+        "    E    ",
+        "         "
+      ],
+      [
+        "         ",
+        "    G    ",
+        "  G   G  ",
+        "         ",
+        " G     G ",
+        "         ",
+        "  G   G  ",
+        "    G    ",
+        "         "
+      ]
+    ],
+    "matchers": {
+      "A": {
+        "block": "forbidden_arcanus:polished_darkstone"
+      },
+      "B": {
+        "block": "forbidden_arcanus:arcane_crystal_obelisk",
+        "state": {
+          "active": "true",
+          "part": "lower"
+        }
+      },
+      "D": {
+        "block": "forbidden_arcanus:gilded_chiseled_polished_darkstone"
+      },
+      "E": {
+        "block": "forbidden_arcanus:arcane_crystal_obelisk",
+        "state": {
+          "active": "false",
+          "part": "middle"
+        }
+      },
+      "F": {
+        "block": "forbidden_arcanus:arcane_polished_darkstone_pillar",
+        "state": {
+          "type": "single"
+        }
+      },
+      "G": {
+        "block": "forbidden_arcanus:arcane_crystal_obelisk",
+        "state": {
+          "active": "false",
+          "part": "upper"
+        }
+      },
+      "H": {
+        "block": "forbidden_arcanus:chiseled_arcane_polished_darkstone"
+      },
+      "I": {
+        "block": "forbidden_arcanus:darkstone_pedestal"
+      },
+      "J": {
+        "block": "forbidden_arcanus:hephaestus_forge",
+        "state": {
+          "activated": "true",
+          "forge_tier": "5"
+        }
+      }
+    }
+  }
+}

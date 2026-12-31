@@ -1,0 +1,42 @@
+{
+  "type": "infinity_nexus_multiblock:multiblock",
+  "definition": "infinity_nexus_multiblock:fabrica_de_voxel_cube",
+  "inputs": [
+    {
+      "type": "item",
+      "ingredient": "minecraft:dirt",
+      "count": 12
+    },
+    {
+      "type": "fluid",
+      "ingredient": "minecraft:water",
+      "amount": 20
+    },
+    {
+      "type": "entity",
+      "id": "minecraft:pig"
+    },
+    {
+      "type": "energy",
+      "amount": 350
+    }
+  ],
+  "outputs": [
+    {
+      "type": "entity",
+      "id": "minecraft:cow",
+      "spawn": "S"
+    },
+    {
+      "type": "item",
+      "id": "minecraft:gold_ingot",
+      "count": 1,
+      "chance": 1.0
+    },
+    {
+      "type": "energy",
+      "amount": 500
+    }
+  ],
+  "time": 100
+}
