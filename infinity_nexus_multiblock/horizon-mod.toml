@@ -4,7 +4,7 @@
 # (mod.<id>:true) e no namespace dos seus blocos/itens (<id>:caminho).
 id = "infinity_nexus_multiblock"
 name = "Infinity Nexus Multiblock"
-version = "1.0.0"
+version = "1.0.1"
 description = "Infinity Nexus Multiblock: addon do ecossistema Infinity Nexus construido sobre o Infinity Nexus Core."
 authors = ["Reavik"]
 license = "MIT"
@@ -23,7 +23,7 @@ capabilities = ["registries"]
 infinity_nexus_core = "^1"
 
 [wasm]
-sha512 = "10b7abe8229db44804f9a73ee49638c1049fc706312da3260dd9da73a671ef4ec11ce283e9c05faab9ec98d5fdd6cd21226c5b22836e215bf5579b3e0a9840a4"
+sha512 = "e5b90ba6e4f41af18737acb832801953d420b627998366e0d2431cdfcb80058c9db7c7fd136ddc540eb1b7389bc029f68f08bc54e508e061bc368a912721d320"
 toolchain = "1.99.1 58cf8f9c35b355199727627d07ae34a4e2846d67"
 linked = { infinity_nexus_core = "81233bf1b7caf1983b3086f483676b251d1ad8ab752b36d587ac4a6d82ea25edf29da1aad9f6f2354233c9ae4454c9595e49b79076da185831b96e3e604e32eb" }
 

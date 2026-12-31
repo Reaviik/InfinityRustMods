@@ -175,7 +175,7 @@ dependencies = [
 
 [[package]]
 name = "mod-infinity_nexus_multiblock"
-version = "1.0.0"
+version = "1.0.1"
 dependencies = [
  "horizon-mod-api",
  "horizon-mod-runtime",
